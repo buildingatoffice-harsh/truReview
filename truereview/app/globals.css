@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+:root {
+  --font-epilogue: 'Epilogue', sans-serif;
+  --font-inter: 'Inter', sans-serif;
+  --forest: #1B4D3E;
+  --amber: #F5A623;
+  --canvas: #FFFFFF;
+  --surface: #e7fff3;
+  --surface-low: #caffea;
+  --surface-high: #bff3de;
+  --secondary-container: #baeed9;
+  --near-black: #1A1A1A;
+}
+
+.font-epilogue { font-family: var(--font-epilogue); }
+.font-inter { font-family: var(--font-inter); }
+
+.card-asymmetric {
+  border-radius: 1.5rem 0rem 1.5rem 0rem;
+}
+
+.card-asymmetric-inverted {
+  border-radius: 0rem 1.5rem 0rem 1.5rem;
+}
+
+.organic-clip-bottom {
+  clip-path: ellipse(120% 85% at 50% 0%);
+}
+
+@keyframes spin-slow {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.animate-spin-slow { animation: spin-slow 20s linear infinite; }
+
+@keyframes pulse-gentle {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+}
+
+.animate-pulse-gentle { animation: pulse-gentle 3s ease-in-out infinite; }
+
+@keyframes draw-arc {
+  from { stroke-dashoffset: 565; }
+  to { stroke-dashoffset: var(--target-offset); }
+}
+
+.animate-draw-arc {
+  animation: draw-arc 1.5s ease-out forwards;
+}
+
+@keyframes marquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.animate-marquee { animation: marquee 20s linear infinite; }
