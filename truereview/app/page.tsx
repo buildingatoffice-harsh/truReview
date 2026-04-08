@@ -13,13 +13,13 @@ export default function HomePage() {
   return (
     <main>
       <Navbar />
-      <Hero />
+      <section id="home"><Hero /></section>
       <ReasonsSection />
-      <HowItWorks />
+      <section id="how-it-works"><HowItWorks /></section>
       <AnalyzerSection />
       <DarkFeatureSection />
       <TestimonialsSection />
-      <AboutSection />
+      <section id="about"><AboutSection /></section>
       <CTASection />
       <Footer />
     </main>
